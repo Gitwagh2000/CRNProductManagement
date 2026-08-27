@@ -1,0 +1,6 @@
+@CRN.ProductAPI.API_HostAddress = http://localhost:5069
+
+GET {{CRN.ProductAPI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
